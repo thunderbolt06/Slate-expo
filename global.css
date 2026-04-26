@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS variables ported from Slate-app/Slate/app/globals.css.
+   NativeWind v4 reads these on iOS/Android via inline-rem; on Web they
+   feed Tailwind class colors via rgb(var(--token)/<alpha-value>). */
+
+:root {
+  --background: 253 253 253;
+  --foreground: 7 59 76;
+  --card: 255 255 255;
+  --card-foreground: 7 59 76;
+  --popover: 255 255 255;
+  --popover-foreground: 7 59 76;
+  --primary: 239 71 111;
+  --primary-foreground: 255 255 255;
+  --secondary: 255 209 102;
+  --secondary-foreground: 7 59 76;
+  --muted: 240 244 248;
+  --muted-foreground: 17 138 178;
+  --accent: 17 138 178;
+  --accent-foreground: 255 255 255;
+  --destructive: 239 71 111;
+  --border: 7 59 76;
+  --input: 7 59 76;
+  --ring: 7 59 76;
+  --radius: 1rem;
+  --sl-navy: 7 59 76;
+}
+
+.dark:root,
+.dark {
+  --background: 17 17 17;
+  --foreground: 240 240 240;
+  --card: 26 26 26;
+  --card-foreground: 240 240 240;
+  --popover: 26 26 26;
+  --popover-foreground: 240 240 240;
+  --primary: 239 71 111;
+  --primary-foreground: 255 255 255;
+  --secondary: 255 209 102;
+  --secondary-foreground: 7 59 76;
+  --muted: 26 26 26;
+  --muted-foreground: 163 163 163;
+  --accent: 17 138 178;
+  --accent-foreground: 255 255 255;
+  --destructive: 239 71 111;
+  --border: 51 51 51;
+  --input: 51 51 51;
+  --ring: 51 51 51;
+  --sl-navy: 240 240 240;
+}
+
+/* Web-only: keep the body background in sync without React mount lag. */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    color-scheme: dark;
+  }
+}
